@@ -1,12 +1,14 @@
 
 # JobMate Project - Setup Guide
 
+JobMate was developed as a group project. [Original project repository](https://github.com/verdabatool/JobMate).
+
 ## 1. Clone the Repository
 
 Clone the entire repository into your local system:
 
 ```bash
-git clone git@github.com:verdabatool/JobMate.git
+git clone https://github.com/GoharNayyab/JobMate-AI.git
 ```
 
 ## 2. Create and Activate a Virtual Environment
